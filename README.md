@@ -4,8 +4,8 @@ Perared By: Ryskulov Alinur
  
 Contents
 - Presentation(https://drive.google.com/file/d/1U5ZcVq_qLBiIZaAEE-HiQNW7hUXgJYVx/view)
-- Video(https://youtu.be/Ypcmhp6L24M)
-- [Description](#description)
+- Video(https://youtu.be/-nD_Kxj_G2U   ,    https://youtu.be/LTncxaj7JZE) Агай у меня в приложении лимит 10 минут был из за этого 2 видео
+- [Description]()
 
 
 ### Presentation Link
