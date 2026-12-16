@@ -73,22 +73,16 @@ Calculates total income and expenses.
 
 out.println("Balance: " + (totalIncome - totalOutcome));
 
-Prints the final balance.
-
-```
-Collections.sort(numbers);
-System.out.println(numbers);
-
-Collections.sort(numbers, Collections.reverseOrder());
-System.out.println(numbers);
-
-System.out.println( Collections.max(numbers));
-System.out.println( Collections.min(numbers));
-```
-
-### Screenshots
-
-
 
 
 ### Conclusion
+
+## Conclusion
+
+This project demonstrates a simple financial transaction analyzer developed in Java. It reads transaction data from an input file, identifies income and expenses, detects currencies, and converts all amounts into Kyrgyz soms (KGS) using predefined exchange rates.
+
+The program calculates total income, total expenses, and the final balance. It also identifies invalid or incomplete transactions and counts skipped entries. All results are saved to an output file.
+
+Through this project, I practiced working with files, exception handling, loops, conditional statements, strings, and mathematical calculations in Java.
+
+**Overall, this project helped me improve my Java programming skills and understand how to create a basic file-based financial management system.**
